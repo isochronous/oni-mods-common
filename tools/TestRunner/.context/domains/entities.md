@@ -113,7 +113,7 @@ TestRunner runs a mod's in-game tests in the real game with nobody at the keyboa
 | `OniAssertException`, `SkipException` | `Attributes.cs` | thrown by `t.Assert` and `t.Skip` |
 | `TestContext` | `TestContext.cs` | `Assert`, `World`, `Tools`, `Dupes`, waits (`Frames`, `WaitGameSeconds`, `WaitRealSeconds`, `WaitUntil`), `Rect`, `Area`, `Log`, `Cleanup`, `AllowLogError`, `Skip`, `Speed`, `InstantBuild`, `ResearchAll`, `Screenshot`, `Press`, `PointAt`, `LookAt`, `Generated`, `LoadErrors` |
 | `Wait` and its subclasses, `CellRect` | `TestContext.cs` | what a test yields; a rectangle of cells |
-| `OniAssert` | `OniAssert.cs` | `True`, `False`, `Eq`, `NotEq`, `Null`, `NotNull`, `Has`, `Lacks`, `Fail` |
+| `OniAssert` | `OniAssert.cs` | `True`, `False`, `Eq`, `Near`, `NotEq`, `Null`, `NotNull`, `Has`, `Lacks`, `Fail` |
 | `World`, `Cells` | `World.cs` | `Build`, `At`, `Destroy`, `LogicNetwork`, `LogicConnections` at layer 0; cell descriptions |
 | `Tools`, `UtilityDragSession` | `Tools.cs` | the real utility build tool at layer 1: `Path`, `Sweep`, `PreviewTint`, `PreviewValid` |
 | `Dupes` | `Dupes.cs` | `Box`, `ClearBox`, `Spawn`, `Grant`, `GrantAll`, `Drop`, `Remove`, `RemoveAll` |

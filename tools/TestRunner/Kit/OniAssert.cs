@@ -29,6 +29,13 @@ namespace Isochronous.TestKit
 				throw new OniAssertException(message + " (expected " + Show(expected) + ", got " + Show(actual) + ")");
 		}
 
+		/// <summary>A float within <paramref name="tolerance"/> of the expected value.</summary>
+		public void Near(float expected, float actual, float tolerance, string message)
+		{
+			if (!(Math.Abs(expected - actual) <= tolerance))
+				throw new OniAssertException(message + " (expected " + Show(expected) + " within " + Show(tolerance) + ", got " + Show(actual) + ")");
+		}
+
 		public void NotEq<T>(T unexpected, T actual, string message)
 		{
 			if (EqualityComparer<T>.Default.Equals(unexpected, actual))

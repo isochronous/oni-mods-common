@@ -243,7 +243,7 @@ public static class WireDrags
   cell with a frame between (a careful drag), `Sweep(from, to)` is one move (a fast swipe);
   `PreviewTint(cell)` is the preview's colour just before the button went up (white: buildable).
   Disposed, or at cleanup, the select tool is back and any drag is cancelled.
-- `t.Assert`: `True`, `False`, `Eq`, `NotEq`, `Null`, `NotNull`, `Has(flag, bits)`, `Lacks`, `Fail`.
+- `t.Assert`: `True`, `False`, `Eq`, `Near(expected, actual, tolerance)`, `NotEq`, `Null`, `NotNull`, `Has(flag, bits)`, `Lacks`, `Fail`.
 - `t.Log(text)` goes into the result's notes and `Player.log`; `t.Cleanup(action)` runs after the
   test whatever happened; `t.AllowLogError(regex)` for an error the game is expected to log,
   because any `Error`, `Exception` or `Assert` logged during a test fails it otherwise;
