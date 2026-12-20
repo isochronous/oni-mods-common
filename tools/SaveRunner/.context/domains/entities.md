@@ -159,3 +159,11 @@ First use (OM-016, 2026-11-12, The Aftermath v009, stock game): 156 mods 20.7 GB
 **Tags:** mod-build
 
 Building SaveRunner deploys it to `Documents\Klei\OxygenNotIncluded\mods\local\SaveRunner`, and the game loads that copy, so a run uses whichever checkout built SaveRunner last. With two checkouts (a worktree beside `common/`), rebuild from the checkout under test right before the run and compare the hash of `bin\Release\SaveRunner.dll` with the deployed `SaveRunner.dll`.
+
+## Runs on a player's own colony
+**Id:** blk-3dbfa4c90652
+
+- `Documents\Klei\OxygenNotIncluded` can be a symlink to another folder (on Jeremy's machine, `OxygenNotIncluded.live`; an older `OxygenNotIncluded.APP` copy beside it is stale). Read saves, `mods.json` and `mods\Steam\<id>` through the link, and never from a sibling copy.
+- With `-Runtime Moono`, a Moono launcher window set to show at start can take the launch over: OniMoono exits 0 within a few minutes and writes no `moono.log`. That run never reached the save. Report it and wait for the launcher to be turned off; do not relaunch in a loop.
+- To run a patched build of a Workshop mod instead of the Workshop copy, deploy the build to a new folder under `mods\local` and pass it in `-With` and the Workshop id in `-Without`. The launcher's own `mods.json` restore covers both, and the `mods\Steam\<id>` folder is never touched (OM-024 runs 3 and 4).
+- The game writes nothing to its log when an item is held twice or a rail packet is over capacity; a probe mod that logs object ids at `Storage.Store`, `Pickupable.TryAbsorb` and the rail's `AddPickupable`/`RemovePickupable` is what shows it.
