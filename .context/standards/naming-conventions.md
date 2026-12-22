@@ -17,7 +17,7 @@ One section per tool; each section applies to its own tool's folder and holds th
 **Tags:** tool-build
 
 - The tool lives in `common/tools/ModCheck`: `ModCheck.csproj` and `Program.cs`. The project, the assembly and the folder share the name `ModCheck`.
-- The ICON store for the tool is `common/tools/ModCheck/.context`.
+- The tool's knowledge lives in common's single node: `domains/ModCheck/` and the ModCheck sections of the standards.
 - Build output goes to `bin/` and `obj/` (ignored by `common/.gitignore`).
 
 ### Code Naming

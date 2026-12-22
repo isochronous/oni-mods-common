@@ -21,7 +21,7 @@ Top-level folders and key files:
 
 - `Program.cs`: the whole tool: `Main`, the `ModStrings` walk (`Collect`), `WritePot`, `CheckOptionKeys`, and the po checks (`CheckPo`, `ReadPo` and the parameter and link comparisons).
 - `StringsTemplate.csproj`: the .NET 8 console project, C# 9, nullable off, no package references. A Release build lands at `bin/Release/net8.0/StringsTemplate.dll`, where `translations.py` runs it; `bin/` and `obj/` are ignored by git.
-- `tools/Translations/translations.py`, one folder up and outside this node: finds the game's `Managed` folder (`ONI_GAME_FOLDER` or the Steam library), builds this tool and runs it per mod.
+- `tools/Translations/translations.py`, one folder up and outside this tool's folder: finds the game's `Managed` folder (`ONI_GAME_FOLDER` or the Steam library), builds this tool and runs it per mod.
 - The user-facing guide is the Translations section of `common/README.md`.
 
 The documents about StringsTemplate in this store: [entities](entities.md) and [glossary](glossary.md) beside this overview, and the `StringsTemplate` section of each of the [standards](../../standards/README.md).

@@ -94,7 +94,7 @@ ModCheck is one file, `Program.cs`, and one project file, `ModCheck.csproj`.
 **Id:** blk-233f0aed6e04  
 **Tags:** probe
 
-One concern per file, all in the node root:
+One concern per file, all in the tool's folder:
 
 | File | Holds |
 |------|-------|
