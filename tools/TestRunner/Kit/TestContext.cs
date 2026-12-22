@@ -183,6 +183,16 @@ namespace Isochronous.TestKit
 		}
 
 		/// <summary>
+		/// The locked mouse over the object's drawing, for a hover card that needs the cursor on the
+		/// object itself: a small debris pile shows up only when the cursor is over the pile, not
+		/// anywhere in its cell.
+		/// </summary>
+		public void PointAt(GameObject target)
+		{
+			Isochronous.TestRunner.Harness.LockMouse(target);
+		}
+
+		/// <summary>
 		/// A key press as the game hands one to its screens: the action's key down, then up, through
 		/// KScreenManager, the topmost screen first, until one takes it (the physical keyboard stays
 		/// ignored). Yield it: the screens act on it over the next frames.

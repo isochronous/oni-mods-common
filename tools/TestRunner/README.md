@@ -278,6 +278,8 @@ public static class WireDrags
   topmost first, until one takes it); the physical keyboard stays ignored.
 - `t.PointAt(cell)` puts the locked mouse over a cell, for a test that needs the cursor or its hover
   card there.
+- `t.PointAt(gameObject)` puts it over the object's drawing (its collider's centre), for a hover card that
+  needs the cursor on the object itself: a small debris pile shows up only under the cursor, not anywhere in its cell.
 
 **Pace tests to the game.** The game is built for a player's speed: build, change, rebuild and clear
 frames apart, and its sim callbacks arrive after the objects they belong to are gone (in one case an

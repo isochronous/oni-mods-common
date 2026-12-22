@@ -44,6 +44,18 @@ namespace Isochronous.TestRunner
 		}
 
 		/// <summary>
+		/// The locked mouse at the centre of the object's collider, which is what the select tool
+		/// hits, or a quarter cell above its pivot when it has none.
+		/// </summary>
+		public static void LockMouse(GameObject target)
+		{
+			var collider = target.GetComponent<KCollider2D>();
+			Vector3 pos = collider != null ? collider.bounds.center : target.transform.position + new Vector3(0f, 0.25f, 0f);
+			KInputManager.lockedMousePos = Camera.main.WorldToScreenPoint(pos);
+			KInputManager.isMousePosLocked = true;
+		}
+
+		/// <summary>
 		/// The locked mouse in the bottom right corner of the screen, where no hover card or tool
 		/// visualizer it raises covers what a test looks at or captures. Tests that need the cursor
 		/// somewhere call TestContext.PointAt.
