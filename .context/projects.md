@@ -6,3 +6,9 @@ row is never deleted or reordered on your behalf.
 | Name | Path |
 |------|------|
 | tools | `tools` |
+| ModCheck | `tools/ModCheck` |
+| SaveRunner | `tools/SaveRunner` |
+| TestRunner | `tools/TestRunner` |
+| StringsTemplate | `tools/Translations/StringsTemplate` |
+| WorkshopUpload | `tools/WorkshopUpload` |
+| WorldgenDriver | `tools/WorldgenDriver` |

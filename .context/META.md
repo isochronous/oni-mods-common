@@ -1,5 +1,5 @@
 ---
-scope: aggregator
+scope: root
 ---
 # common
 
